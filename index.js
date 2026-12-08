@@ -1,7 +1,7 @@
 import express from "express";
 import { dbPromise } from "./database/db.js";
 
-const PORTA = 3000;
+const PORTA = process.env.PORT || 3000;
 const app = express();
 
 const db = await dbPromise;
@@ -14,13 +14,14 @@ app.get("/", (req, res) => {
     res.redirect("/login.html");
 });
 
-const paginas = ["login", "registro", "adocoes", "sobre", "inicio", "duvidas"];
+const paginas = ["login", "registro", "adocoes", "sobre", "inicio", "duvidas", "ficha"];
 
 for (const pagina of paginas) {
     app.get("/" + pagina + ".html", (req, res) => {
         res.sendFile(import.meta.dirname + "/public/html/" + pagina + ".html");
     });
 }
+
 
 app.post("/api/login", async (req, res) => {
     const dados = req.body || {};

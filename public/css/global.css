@@ -17,10 +17,14 @@ header {
 
 .logo {
     display: block;
-    width: 142px;
-    height: 30px;
-    background-color: #fff;
 }
+
+.logo img {
+    display: block;
+    height: 40px;
+    width: auto;
+}
+
 #navegacao {
     display: flex;
     align-items: center;
@@ -87,4 +91,8 @@ footer nav a {
     color: #fff;
     text-decoration: none;
     font-size: 12px;
+}
+
+main {
+    min-height: calc(100vh - 160px);
 }
