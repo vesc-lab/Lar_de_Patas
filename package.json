@@ -1,0 +1,16 @@
+{
+  "name": "lar_de_patas",
+  "version": "1.0.0",
+  "description": "Site de adoção de animais",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "seed": "node database/seed.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  }
+}

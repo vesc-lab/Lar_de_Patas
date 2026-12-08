@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    background-color: #E4683F;
+    padding: 0 30px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: block;
+    width: 142px;
+    height: 30px;
+    background-color: #fff;
+}
+#navegacao {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+#navegacao a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 19px;
+    padding: 3px 7px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+}
+#navegacao #ativo {
+    background-color: #fff;
+    color: #E4683F;
+}
+
+#login {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #fff;
+    border-radius: 30px;
+    padding-left: 17px;
+    font-size: 17px;
+    text-decoration: none;
+    color: #000;
+}
+
+#login img {
+    height: 40px;
+}
+
+
+
+footer {
+    background-color: #E4683F;
+    height: 100px;
+    padding: 18px 30px 12px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rodape_inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+footer small, footer span {
+    color: #fff;
+    font-size: 12px;
+}
+
+footer nav {
+    display: flex;
+    gap: 8px;
+}
+
+footer nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+}

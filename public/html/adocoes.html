@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="../js/adocoes.js"></script>
+    <link rel="stylesheet" href="../css/adocoes.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a class="logo" href="inicio.html"></a>
+
+        <nav id="navegacao">
+            <a href="inicio.html">Início</a>
+            <a id="ativo" href="adocoes.html">Adoções</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="duvidas.html">Dúvidas</a>
+        </nav>
+
+        <a href="login.html" id="login">
+            Login
+            <img src="../imagens/perfil.png" alt="">
+        </a>
+    </header>
+    <main>
+        <section class="apresetacao">
+            <h1>ENCONTRE SEU NOVO MELHOR AMIGO!</h1>
+            <img src="../imagens/linha_ondulada.svg" alt="Linha ondulada">
+        </section>
+        <section class="filtros">
+            <form id="form_filtros">
+                <input type="search" id="busca" placeholder="Nome do animal">
+
+                <select id="filtro_especie">
+                    <option value="">Espécie</option>
+                    <option value="Cachorro">Cachorro</option>
+                    <option value="Gato">Gato</option>
+                </select>
+
+                <select id="filtro_porte">
+                    <option value="">Porte</option>
+                    <option value="Pequeno">Pequeno</option>
+                    <option value="Médio">Médio</option>
+                    <option value="Grande">Grande</option>
+                </select>
+
+                <select id="filtro_idade">
+                    <option value="">Idade</option>
+                    <option value="Filhote">Filhote</option>
+                    <option value="Adulto">Adulto</option>
+                    <option value="Idoso">Idoso</option>
+                </select>
+
+                <select id="filtro_sexo">
+                    <option value="">Sexo</option>
+                    <option value="Macho">Macho</option>
+                    <option value="Fêmea">Fêmea</option>
+                </select>
+            </form>
+        </section>
+
+        <section class="animais">
+            <div id="lista_animais"></div>
+        </section>
+
+        <section class="paginacao" id="paginacao">
+            <button type="button" class="pagina ativa">1</button>
+            <button type="button" class="pagina">2</button>
+            <button type="button" class="pagina">3</button>
+            <button type="button" class="pagina" id="proxima">></button>
+        </section>
+    </main>
+  	<footer>
+    	<a class="logo" href="inicio.html"></a>
+
+    	<div class="rodape_inferior">
+      		<small>© 2026 Lar de Patas. Feito com carinho, por todos eles.</small>
+      		<nav>
+				<a href="adocoes.html">Adoções</a>
+				<span>|</span>
+				<a href="#">Como adotar</a>
+				<span>|</span>
+				<a href="#">Seja voluntário</a>
+				<span>|</span>
+				<a href="sobre.html">Sobre nós</a>
+      		</nav>
+    	</div>
+  	</footer>
+</body>
+</html>
