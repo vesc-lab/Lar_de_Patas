@@ -50,10 +50,7 @@ function main() {
     buscarAnimais();
 }
 
-// Pede ao servidor os animais que combinam com os filtros escolhidos.
-// O servidor consulta o banco de dados e devolve a lista.
 async function buscarAnimais() {
-    // Monta algo como: /api/animais?busca=mel&especie=Gato
     const filtros = new URLSearchParams();
     filtros.set("busca", campo_busca.value);
     filtros.set("especie", filtro_especie.value);
